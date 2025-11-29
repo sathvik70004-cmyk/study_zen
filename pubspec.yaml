@@ -13,6 +13,16 @@ dependencies:
   # Here are the AI brains we needed
   google_generative_ai: ^0.4.6
   intl: ^0.19.0
+  # ... your other dependencies (google_generative_ai, intl) are here
+  shared_preferences: ^2.2.2  # For "Remember Me"
+  sqflite: ^2.3.0             # The Database
+  path: ^1.9.0                # Helper for Database
+  fl_chart: ^0.66.0           # The Bar Graph
+  pdf: ^3.10.0
+  printing: ^5.11.0
+  url_launcher: ^6.2.5
+  flutter_markdown: ^0.6.22
+  audioplayers: ^6.0.0
 
 dev_dependencies:
   flutter_test:
@@ -21,3 +31,7 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/white.mp3
+    - assets/pink.mp3
+    - assets/brown.mp3
